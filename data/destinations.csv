@@ -1,0 +1,159 @@
+destination,slug,destination_type,country,representative_locality,latitude,longitude,guide_url
+New York City,new-york-city,city,United States,New York City,40.7143,-74.006,https://worldweatherweb.com/weather/new-york-city/
+Paris,paris,city,France,Paris,48.8534,2.3488,https://worldweatherweb.com/weather/paris/
+Chicago,chicago,city,United States,Chicago,41.85,-87.65,https://worldweatherweb.com/weather/chicago/
+London,london,city,United Kingdom,London,51.5085,-0.1257,https://worldweatherweb.com/weather/london/
+Tokyo,tokyo,city,Japan,Tokyo,35.6895,139.6917,https://worldweatherweb.com/weather/tokyo/
+San Diego,san-diego,city,United States,San Diego,32.7157,-117.1647,https://worldweatherweb.com/weather/san-diego/
+Rome,rome,city,Italy,Rome,41.8919,12.5113,https://worldweatherweb.com/weather/rome/
+Mexico City,mexico-city,city,Mexico,Mexico City,19.4285,-99.1277,https://worldweatherweb.com/weather/mexico-city/
+Barcelona,barcelona,city,Spain,Barcelona,41.3888,2.159,https://worldweatherweb.com/weather/barcelona/
+Bali,bali,city,Indonesia,Denpasar,-8.65,115.2167,https://worldweatherweb.com/weather/bali/
+Amsterdam,amsterdam,city,Netherlands,Amsterdam,52.374,4.8897,https://worldweatherweb.com/weather/amsterdam/
+Phoenix,phoenix,city,United States,Phoenix,33.4484,-112.074,https://worldweatherweb.com/weather/phoenix/
+Los Angeles,los-angeles,city,United States,Los Angeles,34.0522,-118.2437,https://worldweatherweb.com/weather/los-angeles/
+Reykjavik,reykjavik,city,Iceland,Reykjavík,64.1355,-21.8954,https://worldweatherweb.com/weather/reykjavik/
+Lisbon,lisbon,city,Portugal,Lisbon,38.7251,-9.1498,https://worldweatherweb.com/weather/lisbon/
+Madrid,madrid,city,Spain,Madrid,40.4165,-3.7026,https://worldweatherweb.com/weather/madrid/
+Singapore,singapore,city,Singapore,Singapore,1.2897,103.8501,https://worldweatherweb.com/weather/singapore/
+Houston,houston,city,United States,Houston,29.7633,-95.3633,https://worldweatherweb.com/weather/houston/
+Bora Bora,bora-bora,city,French Polynesia,Vaitape,-16.5004,-151.7415,https://worldweatherweb.com/weather/bora-bora/
+Montreal,montreal,city,Canada,Montréal,45.5088,-73.5878,https://worldweatherweb.com/weather/montreal/
+Venice,venice,city,Italy,Venice,45.4408,12.3155,https://worldweatherweb.com/weather/venice/
+Prague,prague,city,Czechia,Prague,50.088,14.4208,https://worldweatherweb.com/weather/prague/
+Dubai,dubai,city,United Arab Emirates,Dubai,25.0772,55.3093,https://worldweatherweb.com/weather/dubai/
+Dublin,dublin,city,Ireland,Dublin,53.3331,-6.2489,https://worldweatherweb.com/weather/dublin/
+Dallas,dallas,city,United States,Dallas,32.7831,-96.8067,https://worldweatherweb.com/weather/dallas/
+San Antonio,san-antonio,city,United States,San Antonio,29.4241,-98.4936,https://worldweatherweb.com/weather/san-antonio/
+Copenhagen,copenhagen,city,Denmark,Copenhagen,55.6759,12.5655,https://worldweatherweb.com/weather/copenhagen/
+Istanbul,istanbul,city,Turkey,Istanbul,41.0138,28.9497,https://worldweatherweb.com/weather/istanbul/
+Mallorca,mallorca,city,Spain,Palma de Mallorca,39.5696,2.6502,https://worldweatherweb.com/weather/mallorca/
+Toronto,toronto,city,Canada,Toronto,43.6533,-79.3839,https://worldweatherweb.com/weather/toronto/
+Hong Kong,hong-kong,city,Hong Kong,Hong Kong,22.2783,114.1747,https://worldweatherweb.com/weather/hong-kong/
+Seoul,seoul,city,South Korea,Seoul,37.566,126.9784,https://worldweatherweb.com/weather/seoul/
+Amalfi,amalfi,city,Italy,Amalfi town,40.6281,14.5943,https://worldweatherweb.com/weather/amalfi/
+Florence,florence,city,Italy,Florence,43.7792,11.2463,https://worldweatherweb.com/weather/florence/
+Edinburgh,edinburgh,city,United Kingdom,Edinburgh,55.9521,-3.1965,https://worldweatherweb.com/weather/edinburgh/
+Santorini,santorini,city,Greece,Thira (Fira),36.423,25.4348,https://worldweatherweb.com/weather/santorini/
+Sydney,sydney,city,Australia,Sydney,-33.8678,151.2073,https://worldweatherweb.com/weather/sydney/
+Bangkok,bangkok,city,Thailand,Bangkok,13.754,100.5014,https://worldweatherweb.com/weather/bangkok/
+Madeira,madeira,city,Portugal,Funchal,32.6669,-16.9241,https://worldweatherweb.com/weather/madeira/
+Budapest,budapest,city,Hungary,Budapest,47.4984,19.0404,https://worldweatherweb.com/weather/budapest/
+Taipei,taipei,city,Taiwan,Taipei,25.0531,121.5264,https://worldweatherweb.com/weather/taipei/
+Buenos Aires,buenos-aires,city,Argentina,Buenos Aires,-34.6131,-58.3772,https://worldweatherweb.com/weather/buenos-aires/
+Milan,milan,city,Italy,Milan,45.4643,9.1895,https://worldweatherweb.com/weather/milan/
+Nice,nice,city,France,Nice,43.7031,7.2661,https://worldweatherweb.com/weather/nice/
+Shanghai,shanghai,city,China,Shanghai,31.2222,121.4581,https://worldweatherweb.com/weather/shanghai/
+Marrakech,marrakech,city,Morocco,Marrakesh,31.6342,-7.9999,https://worldweatherweb.com/weather/marrakech/
+Cali,cali,city,Colombia,Cali,3.4305,-76.5199,https://worldweatherweb.com/weather/cali/
+Phuket,phuket,city,Thailand,Phuket,7.8906,98.3981,https://worldweatherweb.com/weather/phuket/
+Rio de Janeiro,rio-de-janeiro,city,Brazil,Rio de Janeiro,-22.9064,-43.1822,https://worldweatherweb.com/weather/rio-de-janeiro/
+Cape Town,cape-town,city,South Africa,Cape Town,-33.9258,18.4232,https://worldweatherweb.com/weather/cape-town/
+Vienna,vienna,city,Austria,Vienna,48.2085,16.3721,https://worldweatherweb.com/weather/vienna/
+Porto,porto,city,Portugal,Porto,41.1579,-8.6291,https://worldweatherweb.com/weather/porto/
+Ibiza,ibiza,city,Spain,Ibiza Town,38.9089,1.4324,https://worldweatherweb.com/weather/ibiza/
+Naples,naples,city,Italy,Naples,40.8522,14.2681,https://worldweatherweb.com/weather/naples/
+Munich,munich,city,Germany,Munich,48.1374,11.5755,https://worldweatherweb.com/weather/munich/
+Seville,seville,city,Spain,Sevilla,37.3828,-5.9732,https://worldweatherweb.com/weather/seville/
+Lima,lima,city,Peru,Lima,-12.0432,-77.0282,https://worldweatherweb.com/weather/lima/
+Philadelphia,philadelphia,city,United States,Philadelphia,39.9524,-75.1636,https://worldweatherweb.com/weather/philadelphia/
+Berlin,berlin,city,Germany,Berlin,52.5244,13.4105,https://worldweatherweb.com/weather/berlin/
+Crete,crete,city,Greece,Heraklion,35.3387,25.1442,https://worldweatherweb.com/weather/crete/
+Hanoi,hanoi,city,Vietnam,Hanoi,21.0245,105.8412,https://worldweatherweb.com/weather/hanoi/
+Cairo,cairo,city,Egypt,Cairo,30.0626,31.2497,https://worldweatherweb.com/weather/cairo/
+Kyoto,kyoto,city,Japan,Kyoto,35.0211,135.7538,https://worldweatherweb.com/weather/kyoto/
+Stockholm,stockholm,city,Sweden,Stockholm,59.3294,18.0687,https://worldweatherweb.com/weather/stockholm/
+Malaga,malaga,city,Spain,Málaga,36.7202,-4.4203,https://worldweatherweb.com/weather/malaga/
+Beijing,beijing,city,China,Beijing,39.9075,116.3972,https://worldweatherweb.com/weather/beijing/
+Melbourne,melbourne,city,Australia,Melbourne,-37.814,144.9633,https://worldweatherweb.com/weather/melbourne/
+Mykonos,mykonos,city,Greece,Mykonos Town,37.4467,25.3289,https://worldweatherweb.com/weather/mykonos/
+Ho Chi Minh City,ho-chi-minh-city,city,Vietnam,Ho Chi Minh City,10.823,106.6296,https://worldweatherweb.com/weather/ho-chi-minh-city/
+Osaka,osaka,city,Japan,Osaka,34.6938,135.5011,https://worldweatherweb.com/weather/osaka/
+Oslo,oslo,city,Norway,Oslo,59.9127,10.7461,https://worldweatherweb.com/weather/oslo/
+Algarve,algarve,city,Portugal,Faro,37.0194,-7.9322,https://worldweatherweb.com/weather/algarve/
+Tenerife,tenerife,city,Spain,Santa Cruz de Tenerife,28.2916,-16.6291,https://worldweatherweb.com/weather/tenerife/
+Dubrovnik,dubrovnik,city,Croatia,Dubrovnik,42.6412,18.1091,https://worldweatherweb.com/weather/dubrovnik/
+Auckland,auckland,city,New Zealand,Auckland,-36.8485,174.7635,https://worldweatherweb.com/weather/auckland/
+Valencia,valencia,city,Spain,"Valencia, Spain",39.4699,-0.3763,https://worldweatherweb.com/weather/valencia/
+Santiago,santiago,city,Chile,Santiago,-33.4569,-70.6483,https://worldweatherweb.com/weather/santiago/
+Calgary,calgary,city,Canada,Calgary,51.0501,-114.0853,https://worldweatherweb.com/weather/calgary/
+Medellin,medellin,city,Colombia,Medellín,6.245,-75.5715,https://worldweatherweb.com/weather/medellin/
+Helsinki,helsinki,city,Finland,Helsinki,60.1695,24.9354,https://worldweatherweb.com/weather/helsinki/
+Chiang Mai,chiang-mai,city,Thailand,Chiang Mai,18.7904,98.9847,https://worldweatherweb.com/weather/chiang-mai/
+Guadalajara,guadalajara,city,Mexico,Guadalajara,20.6774,-103.3475,https://worldweatherweb.com/weather/guadalajara/
+Delhi,delhi,city,India,Delhi,28.6519,77.2315,https://worldweatherweb.com/weather/delhi/
+Brisbane,brisbane,city,Australia,Brisbane,-27.4679,153.0281,https://worldweatherweb.com/weather/brisbane/
+Monaco,monaco,city,Monaco,Monaco,43.7372,7.4215,https://worldweatherweb.com/weather/monaco/
+Positano,positano,city,Italy,Positano,40.6281,14.485,https://worldweatherweb.com/weather/positano/
+Brussels,brussels,city,Belgium,Brussels,50.8505,4.3488,https://worldweatherweb.com/weather/brussels/
+Bergen,bergen,city,Norway,Bergen,60.393,5.3242,https://worldweatherweb.com/weather/bergen/
+Bogota,bogota,city,Colombia,Bogotá,4.6097,-74.0817,https://worldweatherweb.com/weather/bogota/
+Da Nang,da-nang,city,Vietnam,Da Nang,16.0678,108.2208,https://worldweatherweb.com/weather/da-nang/
+Manila,manila,city,Philippines,Manila,14.6042,120.9822,https://worldweatherweb.com/weather/manila/
+Sapporo,sapporo,city,Japan,Sapporo,43.0667,141.35,https://worldweatherweb.com/weather/sapporo/
+Kuala Lumpur,kuala-lumpur,city,Malaysia,Kuala Lumpur,3.1412,101.6865,https://worldweatherweb.com/weather/kuala-lumpur/
+Split,split,city,Croatia,Split,43.5089,16.4392,https://worldweatherweb.com/weather/split/
+Krakow,krakow,city,Poland,Kraków,50.0614,19.9366,https://worldweatherweb.com/weather/krakow/
+Mumbai,mumbai,city,India,Mumbai,19.0728,72.8826,https://worldweatherweb.com/weather/mumbai/
+Antalya,antalya,city,Turkey,Antalya,36.9081,30.6956,https://worldweatherweb.com/weather/antalya/
+Granada,granada,city,Spain,Granada,37.1882,-3.6067,https://worldweatherweb.com/weather/granada/
+Casablanca,casablanca,city,Morocco,Casablanca,33.5883,-7.6114,https://worldweatherweb.com/weather/casablanca/
+Cappadocia,cappadocia,city,Turkey,Goreme,38.6431,34.8289,https://worldweatherweb.com/weather/cappadocia/
+Spain,spain,country,Spain,Toledo,39.8628,-4.0273,https://worldweatherweb.com/weather/spain/
+Italy,italy,country,Italy,Bologna,44.4949,11.3426,https://worldweatherweb.com/weather/italy/
+Japan,japan,country,Japan,Nagoya,35.1815,136.9066,https://worldweatherweb.com/weather/japan/
+France,france,country,France,Lyon,45.764,4.8357,https://worldweatherweb.com/weather/france/
+Portugal,portugal,country,Portugal,Coimbra,40.2033,-8.4103,https://worldweatherweb.com/weather/portugal/
+Canada,canada,country,Canada,Ottawa,45.4215,-75.6972,https://worldweatherweb.com/weather/canada/
+Turkey,turkey,country,Turkey,Ankara,39.9334,32.8597,https://worldweatherweb.com/weather/turkey/
+Greece,greece,country,Greece,Athens,37.9838,23.7275,https://worldweatherweb.com/weather/greece/
+Australia,australia,country,Australia,Canberra,-35.2809,149.13,https://worldweatherweb.com/weather/australia/
+Thailand,thailand,country,Thailand,Pattaya,12.9236,100.8825,https://worldweatherweb.com/weather/thailand/
+Colombia,colombia,country,Colombia,Cartagena,10.391,-75.4794,https://worldweatherweb.com/weather/colombia/
+Vietnam,vietnam,country,Vietnam,Hue,16.4637,107.5909,https://worldweatherweb.com/weather/vietnam/
+United Kingdom,united-kingdom,country,United Kingdom,Manchester,53.4808,-2.2426,https://worldweatherweb.com/weather/united-kingdom/
+Mexico,mexico,country,Mexico,Cancun,21.1619,-86.8515,https://worldweatherweb.com/weather/mexico/
+China,china,country,China,Chengdu,30.5728,104.0668,https://worldweatherweb.com/weather/china/
+Morocco,morocco,country,Morocco,Fes,34.0181,-5.0078,https://worldweatherweb.com/weather/morocco/
+Germany,germany,country,Germany,Hamburg,53.5511,9.9937,https://worldweatherweb.com/weather/germany/
+Norway,norway,country,Norway,Trondheim,63.4305,10.3951,https://worldweatherweb.com/weather/norway/
+Croatia,croatia,country,Croatia,Zagreb,45.815,15.9819,https://worldweatherweb.com/weather/croatia/
+India,india,country,India,Jaipur,26.9124,75.7873,https://worldweatherweb.com/weather/india/
+Indonesia,indonesia,country,Indonesia,Jakarta,-6.2088,106.8456,https://worldweatherweb.com/weather/indonesia/
+Netherlands,netherlands,country,Netherlands,Utrecht,52.0907,5.1214,https://worldweatherweb.com/weather/netherlands/
+Iceland,iceland,country,Iceland,Akureyri,65.6885,-18.1262,https://worldweatherweb.com/weather/iceland/
+United Arab Emirates,united-arab-emirates,country,United Arab Emirates,Abu Dhabi,24.4539,54.3773,https://worldweatherweb.com/weather/united-arab-emirates/
+Ireland,ireland,country,Ireland,Galway,53.2707,-9.0568,https://worldweatherweb.com/weather/ireland/
+South Korea,south-korea,country,South Korea,Busan,35.1796,129.0756,https://worldweatherweb.com/weather/south-korea/
+Taiwan,taiwan,country,Taiwan,Taichung,24.1477,120.6736,https://worldweatherweb.com/weather/taiwan/
+Argentina,argentina,country,Argentina,Cordoba,-31.4201,-64.1888,https://worldweatherweb.com/weather/argentina/
+Brazil,brazil,country,Brazil,Brasilia,-15.8267,-47.9218,https://worldweatherweb.com/weather/brazil/
+South Africa,south-africa,country,South Africa,Johannesburg,-26.2041,28.0473,https://worldweatherweb.com/weather/south-africa/
+Austria,austria,country,Austria,Salzburg,47.8095,13.055,https://worldweatherweb.com/weather/austria/
+Peru,peru,country,Peru,Cusco,-13.5319,-71.9675,https://worldweatherweb.com/weather/peru/
+Egypt,egypt,country,Egypt,Luxor,25.6872,32.6396,https://worldweatherweb.com/weather/egypt/
+Sweden,sweden,country,Sweden,Gothenburg,57.7089,11.9746,https://worldweatherweb.com/weather/sweden/
+New Zealand,new-zealand,country,New Zealand,Wellington,-41.2865,174.7762,https://worldweatherweb.com/weather/new-zealand/
+Chile,chile,country,Chile,Valparaiso,-33.0472,-71.6127,https://worldweatherweb.com/weather/chile/
+Philippines,philippines,country,Philippines,Cebu City,10.3157,123.8854,https://worldweatherweb.com/weather/philippines/
+Malaysia,malaysia,country,Malaysia,"George Town, Penang",5.4141,100.3288,https://worldweatherweb.com/weather/malaysia/
+California,california,us_state,United States,San Francisco,37.7749,-122.4194,https://worldweatherweb.com/weather/california/
+Florida,florida,us_state,United States,Orlando,28.5383,-81.3792,https://worldweatherweb.com/weather/florida/
+Texas,texas,us_state,United States,Austin,30.2672,-97.7431,https://worldweatherweb.com/weather/texas/
+New York,new-york,us_state,United States,Albany,42.6526,-73.7562,https://worldweatherweb.com/weather/new-york/
+Hawaii,hawaii,us_state,United States,Honolulu,21.3099,-157.8581,https://worldweatherweb.com/weather/hawaii/
+Arizona,arizona,us_state,United States,Tucson,32.2217,-110.9265,https://worldweatherweb.com/weather/arizona/
+Nevada,nevada,us_state,United States,Las Vegas,36.1699,-115.1398,https://worldweatherweb.com/weather/nevada/
+Colorado,colorado,us_state,United States,Denver,39.7392,-104.9903,https://worldweatherweb.com/weather/colorado/
+Washington,washington,us_state,United States,Seattle,47.6062,-122.3321,https://worldweatherweb.com/weather/washington/
+Oregon,oregon,us_state,United States,Portland,45.5152,-122.6784,https://worldweatherweb.com/weather/oregon/
+Utah,utah,us_state,United States,Salt Lake City,40.7608,-111.891,https://worldweatherweb.com/weather/utah/
+Tennessee,tennessee,us_state,United States,Nashville,36.1627,-86.7816,https://worldweatherweb.com/weather/tennessee/
+Georgia,georgia,us_state,United States,Atlanta,33.749,-84.388,https://worldweatherweb.com/weather/georgia/
+North Carolina,north-carolina,us_state,United States,Charlotte,35.2271,-80.8431,https://worldweatherweb.com/weather/north-carolina/
+South Carolina,south-carolina,us_state,United States,Charleston,32.7765,-79.9311,https://worldweatherweb.com/weather/south-carolina/
+Massachusetts,massachusetts,us_state,United States,Boston,42.3601,-71.0589,https://worldweatherweb.com/weather/massachusetts/
+Illinois,illinois,us_state,United States,Springfield,39.7817,-89.6501,https://worldweatherweb.com/weather/illinois/
+Alaska,alaska,us_state,United States,Anchorage,61.2181,-149.9003,https://worldweatherweb.com/weather/alaska/
+Montana,montana,us_state,United States,Bozeman,45.677,-111.0429,https://worldweatherweb.com/weather/montana/
+Wyoming,wyoming,us_state,United States,Jackson,43.4799,-110.7624,https://worldweatherweb.com/weather/wyoming/

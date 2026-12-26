@@ -1,0 +1,1582 @@
+[
+ {
+  "destination": "New York City",
+  "slug": "new-york-city",
+  "destination_type": "city",
+  "country": "United States",
+  "representative_locality": "New York City",
+  "latitude": 40.7143,
+  "longitude": -74.006,
+  "guide_url": "https://worldweatherweb.com/weather/new-york-city/"
+ },
+ {
+  "destination": "Paris",
+  "slug": "paris",
+  "destination_type": "city",
+  "country": "France",
+  "representative_locality": "Paris",
+  "latitude": 48.8534,
+  "longitude": 2.3488,
+  "guide_url": "https://worldweatherweb.com/weather/paris/"
+ },
+ {
+  "destination": "Chicago",
+  "slug": "chicago",
+  "destination_type": "city",
+  "country": "United States",
+  "representative_locality": "Chicago",
+  "latitude": 41.85,
+  "longitude": -87.65,
+  "guide_url": "https://worldweatherweb.com/weather/chicago/"
+ },
+ {
+  "destination": "London",
+  "slug": "london",
+  "destination_type": "city",
+  "country": "United Kingdom",
+  "representative_locality": "London",
+  "latitude": 51.5085,
+  "longitude": -0.1257,
+  "guide_url": "https://worldweatherweb.com/weather/london/"
+ },
+ {
+  "destination": "Tokyo",
+  "slug": "tokyo",
+  "destination_type": "city",
+  "country": "Japan",
+  "representative_locality": "Tokyo",
+  "latitude": 35.6895,
+  "longitude": 139.6917,
+  "guide_url": "https://worldweatherweb.com/weather/tokyo/"
+ },
+ {
+  "destination": "San Diego",
+  "slug": "san-diego",
+  "destination_type": "city",
+  "country": "United States",
+  "representative_locality": "San Diego",
+  "latitude": 32.7157,
+  "longitude": -117.1647,
+  "guide_url": "https://worldweatherweb.com/weather/san-diego/"
+ },
+ {
+  "destination": "Rome",
+  "slug": "rome",
+  "destination_type": "city",
+  "country": "Italy",
+  "representative_locality": "Rome",
+  "latitude": 41.8919,
+  "longitude": 12.5113,
+  "guide_url": "https://worldweatherweb.com/weather/rome/"
+ },
+ {
+  "destination": "Mexico City",
+  "slug": "mexico-city",
+  "destination_type": "city",
+  "country": "Mexico",
+  "representative_locality": "Mexico City",
+  "latitude": 19.4285,
+  "longitude": -99.1277,
+  "guide_url": "https://worldweatherweb.com/weather/mexico-city/"
+ },
+ {
+  "destination": "Barcelona",
+  "slug": "barcelona",
+  "destination_type": "city",
+  "country": "Spain",
+  "representative_locality": "Barcelona",
+  "latitude": 41.3888,
+  "longitude": 2.159,
+  "guide_url": "https://worldweatherweb.com/weather/barcelona/"
+ },
+ {
+  "destination": "Bali",
+  "slug": "bali",
+  "destination_type": "city",
+  "country": "Indonesia",
+  "representative_locality": "Denpasar",
+  "latitude": -8.65,
+  "longitude": 115.2167,
+  "guide_url": "https://worldweatherweb.com/weather/bali/"
+ },
+ {
+  "destination": "Amsterdam",
+  "slug": "amsterdam",
+  "destination_type": "city",
+  "country": "Netherlands",
+  "representative_locality": "Amsterdam",
+  "latitude": 52.374,
+  "longitude": 4.8897,
+  "guide_url": "https://worldweatherweb.com/weather/amsterdam/"
+ },
+ {
+  "destination": "Phoenix",
+  "slug": "phoenix",
+  "destination_type": "city",
+  "country": "United States",
+  "representative_locality": "Phoenix",
+  "latitude": 33.4484,
+  "longitude": -112.074,
+  "guide_url": "https://worldweatherweb.com/weather/phoenix/"
+ },
+ {
+  "destination": "Los Angeles",
+  "slug": "los-angeles",
+  "destination_type": "city",
+  "country": "United States",
+  "representative_locality": "Los Angeles",
+  "latitude": 34.0522,
+  "longitude": -118.2437,
+  "guide_url": "https://worldweatherweb.com/weather/los-angeles/"
+ },
+ {
+  "destination": "Reykjavik",
+  "slug": "reykjavik",
+  "destination_type": "city",
+  "country": "Iceland",
+  "representative_locality": "Reykjavík",
+  "latitude": 64.1355,
+  "longitude": -21.8954,
+  "guide_url": "https://worldweatherweb.com/weather/reykjavik/"
+ },
+ {
+  "destination": "Lisbon",
+  "slug": "lisbon",
+  "destination_type": "city",
+  "country": "Portugal",
+  "representative_locality": "Lisbon",
+  "latitude": 38.7251,
+  "longitude": -9.1498,
+  "guide_url": "https://worldweatherweb.com/weather/lisbon/"
+ },
+ {
+  "destination": "Madrid",
+  "slug": "madrid",
+  "destination_type": "city",
+  "country": "Spain",
+  "representative_locality": "Madrid",
+  "latitude": 40.4165,
+  "longitude": -3.7026,
+  "guide_url": "https://worldweatherweb.com/weather/madrid/"
+ },
+ {
+  "destination": "Singapore",
+  "slug": "singapore",
+  "destination_type": "city",
+  "country": "Singapore",
+  "representative_locality": "Singapore",
+  "latitude": 1.2897,
+  "longitude": 103.8501,
+  "guide_url": "https://worldweatherweb.com/weather/singapore/"
+ },
+ {
+  "destination": "Houston",
+  "slug": "houston",
+  "destination_type": "city",
+  "country": "United States",
+  "representative_locality": "Houston",
+  "latitude": 29.7633,
+  "longitude": -95.3633,
+  "guide_url": "https://worldweatherweb.com/weather/houston/"
+ },
+ {
+  "destination": "Bora Bora",
+  "slug": "bora-bora",
+  "destination_type": "city",
+  "country": "French Polynesia",
+  "representative_locality": "Vaitape",
+  "latitude": -16.5004,
+  "longitude": -151.7415,
+  "guide_url": "https://worldweatherweb.com/weather/bora-bora/"
+ },
+ {
+  "destination": "Montreal",
+  "slug": "montreal",
+  "destination_type": "city",
+  "country": "Canada",
+  "representative_locality": "Montréal",
+  "latitude": 45.5088,
+  "longitude": -73.5878,
+  "guide_url": "https://worldweatherweb.com/weather/montreal/"
+ },
+ {
+  "destination": "Venice",
+  "slug": "venice",
+  "destination_type": "city",
+  "country": "Italy",
+  "representative_locality": "Venice",
+  "latitude": 45.4408,
+  "longitude": 12.3155,
+  "guide_url": "https://worldweatherweb.com/weather/venice/"
+ },
+ {
+  "destination": "Prague",
+  "slug": "prague",
+  "destination_type": "city",
+  "country": "Czechia",
+  "representative_locality": "Prague",
+  "latitude": 50.088,
+  "longitude": 14.4208,
+  "guide_url": "https://worldweatherweb.com/weather/prague/"
+ },
+ {
+  "destination": "Dubai",
+  "slug": "dubai",
+  "destination_type": "city",
+  "country": "United Arab Emirates",
+  "representative_locality": "Dubai",
+  "latitude": 25.0772,
+  "longitude": 55.3093,
+  "guide_url": "https://worldweatherweb.com/weather/dubai/"
+ },
+ {
+  "destination": "Dublin",
+  "slug": "dublin",
+  "destination_type": "city",
+  "country": "Ireland",
+  "representative_locality": "Dublin",
+  "latitude": 53.3331,
+  "longitude": -6.2489,
+  "guide_url": "https://worldweatherweb.com/weather/dublin/"
+ },
+ {
+  "destination": "Dallas",
+  "slug": "dallas",
+  "destination_type": "city",
+  "country": "United States",
+  "representative_locality": "Dallas",
+  "latitude": 32.7831,
+  "longitude": -96.8067,
+  "guide_url": "https://worldweatherweb.com/weather/dallas/"
+ },
+ {
+  "destination": "San Antonio",
+  "slug": "san-antonio",
+  "destination_type": "city",
+  "country": "United States",
+  "representative_locality": "San Antonio",
+  "latitude": 29.4241,
+  "longitude": -98.4936,
+  "guide_url": "https://worldweatherweb.com/weather/san-antonio/"
+ },
+ {
+  "destination": "Copenhagen",
+  "slug": "copenhagen",
+  "destination_type": "city",
+  "country": "Denmark",
+  "representative_locality": "Copenhagen",
+  "latitude": 55.6759,
+  "longitude": 12.5655,
+  "guide_url": "https://worldweatherweb.com/weather/copenhagen/"
+ },
+ {
+  "destination": "Istanbul",
+  "slug": "istanbul",
+  "destination_type": "city",
+  "country": "Turkey",
+  "representative_locality": "Istanbul",
+  "latitude": 41.0138,
+  "longitude": 28.9497,
+  "guide_url": "https://worldweatherweb.com/weather/istanbul/"
+ },
+ {
+  "destination": "Mallorca",
+  "slug": "mallorca",
+  "destination_type": "city",
+  "country": "Spain",
+  "representative_locality": "Palma de Mallorca",
+  "latitude": 39.5696,
+  "longitude": 2.6502,
+  "guide_url": "https://worldweatherweb.com/weather/mallorca/"
+ },
+ {
+  "destination": "Toronto",
+  "slug": "toronto",
+  "destination_type": "city",
+  "country": "Canada",
+  "representative_locality": "Toronto",
+  "latitude": 43.6533,
+  "longitude": -79.3839,
+  "guide_url": "https://worldweatherweb.com/weather/toronto/"
+ },
+ {
+  "destination": "Hong Kong",
+  "slug": "hong-kong",
+  "destination_type": "city",
+  "country": "Hong Kong",
+  "representative_locality": "Hong Kong",
+  "latitude": 22.2783,
+  "longitude": 114.1747,
+  "guide_url": "https://worldweatherweb.com/weather/hong-kong/"
+ },
+ {
+  "destination": "Seoul",
+  "slug": "seoul",
+  "destination_type": "city",
+  "country": "South Korea",
+  "representative_locality": "Seoul",
+  "latitude": 37.566,
+  "longitude": 126.9784,
+  "guide_url": "https://worldweatherweb.com/weather/seoul/"
+ },
+ {
+  "destination": "Amalfi",
+  "slug": "amalfi",
+  "destination_type": "city",
+  "country": "Italy",
+  "representative_locality": "Amalfi town",
+  "latitude": 40.6281,
+  "longitude": 14.5943,
+  "guide_url": "https://worldweatherweb.com/weather/amalfi/"
+ },
+ {
+  "destination": "Florence",
+  "slug": "florence",
+  "destination_type": "city",
+  "country": "Italy",
+  "representative_locality": "Florence",
+  "latitude": 43.7792,
+  "longitude": 11.2463,
+  "guide_url": "https://worldweatherweb.com/weather/florence/"
+ },
+ {
+  "destination": "Edinburgh",
+  "slug": "edinburgh",
+  "destination_type": "city",
+  "country": "United Kingdom",
+  "representative_locality": "Edinburgh",
+  "latitude": 55.9521,
+  "longitude": -3.1965,
+  "guide_url": "https://worldweatherweb.com/weather/edinburgh/"
+ },
+ {
+  "destination": "Santorini",
+  "slug": "santorini",
+  "destination_type": "city",
+  "country": "Greece",
+  "representative_locality": "Thira (Fira)",
+  "latitude": 36.423,
+  "longitude": 25.4348,
+  "guide_url": "https://worldweatherweb.com/weather/santorini/"
+ },
+ {
+  "destination": "Sydney",
+  "slug": "sydney",
+  "destination_type": "city",
+  "country": "Australia",
+  "representative_locality": "Sydney",
+  "latitude": -33.8678,
+  "longitude": 151.2073,
+  "guide_url": "https://worldweatherweb.com/weather/sydney/"
+ },
+ {
+  "destination": "Bangkok",
+  "slug": "bangkok",
+  "destination_type": "city",
+  "country": "Thailand",
+  "representative_locality": "Bangkok",
+  "latitude": 13.754,
+  "longitude": 100.5014,
+  "guide_url": "https://worldweatherweb.com/weather/bangkok/"
+ },
+ {
+  "destination": "Madeira",
+  "slug": "madeira",
+  "destination_type": "city",
+  "country": "Portugal",
+  "representative_locality": "Funchal",
+  "latitude": 32.6669,
+  "longitude": -16.9241,
+  "guide_url": "https://worldweatherweb.com/weather/madeira/"
+ },
+ {
+  "destination": "Budapest",
+  "slug": "budapest",
+  "destination_type": "city",
+  "country": "Hungary",
+  "representative_locality": "Budapest",
+  "latitude": 47.4984,
+  "longitude": 19.0404,
+  "guide_url": "https://worldweatherweb.com/weather/budapest/"
+ },
+ {
+  "destination": "Taipei",
+  "slug": "taipei",
+  "destination_type": "city",
+  "country": "Taiwan",
+  "representative_locality": "Taipei",
+  "latitude": 25.0531,
+  "longitude": 121.5264,
+  "guide_url": "https://worldweatherweb.com/weather/taipei/"
+ },
+ {
+  "destination": "Buenos Aires",
+  "slug": "buenos-aires",
+  "destination_type": "city",
+  "country": "Argentina",
+  "representative_locality": "Buenos Aires",
+  "latitude": -34.6131,
+  "longitude": -58.3772,
+  "guide_url": "https://worldweatherweb.com/weather/buenos-aires/"
+ },
+ {
+  "destination": "Milan",
+  "slug": "milan",
+  "destination_type": "city",
+  "country": "Italy",
+  "representative_locality": "Milan",
+  "latitude": 45.4643,
+  "longitude": 9.1895,
+  "guide_url": "https://worldweatherweb.com/weather/milan/"
+ },
+ {
+  "destination": "Nice",
+  "slug": "nice",
+  "destination_type": "city",
+  "country": "France",
+  "representative_locality": "Nice",
+  "latitude": 43.7031,
+  "longitude": 7.2661,
+  "guide_url": "https://worldweatherweb.com/weather/nice/"
+ },
+ {
+  "destination": "Shanghai",
+  "slug": "shanghai",
+  "destination_type": "city",
+  "country": "China",
+  "representative_locality": "Shanghai",
+  "latitude": 31.2222,
+  "longitude": 121.4581,
+  "guide_url": "https://worldweatherweb.com/weather/shanghai/"
+ },
+ {
+  "destination": "Marrakech",
+  "slug": "marrakech",
+  "destination_type": "city",
+  "country": "Morocco",
+  "representative_locality": "Marrakesh",
+  "latitude": 31.6342,
+  "longitude": -7.9999,
+  "guide_url": "https://worldweatherweb.com/weather/marrakech/"
+ },
+ {
+  "destination": "Cali",
+  "slug": "cali",
+  "destination_type": "city",
+  "country": "Colombia",
+  "representative_locality": "Cali",
+  "latitude": 3.4305,
+  "longitude": -76.5199,
+  "guide_url": "https://worldweatherweb.com/weather/cali/"
+ },
+ {
+  "destination": "Phuket",
+  "slug": "phuket",
+  "destination_type": "city",
+  "country": "Thailand",
+  "representative_locality": "Phuket",
+  "latitude": 7.8906,
+  "longitude": 98.3981,
+  "guide_url": "https://worldweatherweb.com/weather/phuket/"
+ },
+ {
+  "destination": "Rio de Janeiro",
+  "slug": "rio-de-janeiro",
+  "destination_type": "city",
+  "country": "Brazil",
+  "representative_locality": "Rio de Janeiro",
+  "latitude": -22.9064,
+  "longitude": -43.1822,
+  "guide_url": "https://worldweatherweb.com/weather/rio-de-janeiro/"
+ },
+ {
+  "destination": "Cape Town",
+  "slug": "cape-town",
+  "destination_type": "city",
+  "country": "South Africa",
+  "representative_locality": "Cape Town",
+  "latitude": -33.9258,
+  "longitude": 18.4232,
+  "guide_url": "https://worldweatherweb.com/weather/cape-town/"
+ },
+ {
+  "destination": "Vienna",
+  "slug": "vienna",
+  "destination_type": "city",
+  "country": "Austria",
+  "representative_locality": "Vienna",
+  "latitude": 48.2085,
+  "longitude": 16.3721,
+  "guide_url": "https://worldweatherweb.com/weather/vienna/"
+ },
+ {
+  "destination": "Porto",
+  "slug": "porto",
+  "destination_type": "city",
+  "country": "Portugal",
+  "representative_locality": "Porto",
+  "latitude": 41.1579,
+  "longitude": -8.6291,
+  "guide_url": "https://worldweatherweb.com/weather/porto/"
+ },
+ {
+  "destination": "Ibiza",
+  "slug": "ibiza",
+  "destination_type": "city",
+  "country": "Spain",
+  "representative_locality": "Ibiza Town",
+  "latitude": 38.9089,
+  "longitude": 1.4324,
+  "guide_url": "https://worldweatherweb.com/weather/ibiza/"
+ },
+ {
+  "destination": "Naples",
+  "slug": "naples",
+  "destination_type": "city",
+  "country": "Italy",
+  "representative_locality": "Naples",
+  "latitude": 40.8522,
+  "longitude": 14.2681,
+  "guide_url": "https://worldweatherweb.com/weather/naples/"
+ },
+ {
+  "destination": "Munich",
+  "slug": "munich",
+  "destination_type": "city",
+  "country": "Germany",
+  "representative_locality": "Munich",
+  "latitude": 48.1374,
+  "longitude": 11.5755,
+  "guide_url": "https://worldweatherweb.com/weather/munich/"
+ },
+ {
+  "destination": "Seville",
+  "slug": "seville",
+  "destination_type": "city",
+  "country": "Spain",
+  "representative_locality": "Sevilla",
+  "latitude": 37.3828,
+  "longitude": -5.9732,
+  "guide_url": "https://worldweatherweb.com/weather/seville/"
+ },
+ {
+  "destination": "Lima",
+  "slug": "lima",
+  "destination_type": "city",
+  "country": "Peru",
+  "representative_locality": "Lima",
+  "latitude": -12.0432,
+  "longitude": -77.0282,
+  "guide_url": "https://worldweatherweb.com/weather/lima/"
+ },
+ {
+  "destination": "Philadelphia",
+  "slug": "philadelphia",
+  "destination_type": "city",
+  "country": "United States",
+  "representative_locality": "Philadelphia",
+  "latitude": 39.9524,
+  "longitude": -75.1636,
+  "guide_url": "https://worldweatherweb.com/weather/philadelphia/"
+ },
+ {
+  "destination": "Berlin",
+  "slug": "berlin",
+  "destination_type": "city",
+  "country": "Germany",
+  "representative_locality": "Berlin",
+  "latitude": 52.5244,
+  "longitude": 13.4105,
+  "guide_url": "https://worldweatherweb.com/weather/berlin/"
+ },
+ {
+  "destination": "Crete",
+  "slug": "crete",
+  "destination_type": "city",
+  "country": "Greece",
+  "representative_locality": "Heraklion",
+  "latitude": 35.3387,
+  "longitude": 25.1442,
+  "guide_url": "https://worldweatherweb.com/weather/crete/"
+ },
+ {
+  "destination": "Hanoi",
+  "slug": "hanoi",
+  "destination_type": "city",
+  "country": "Vietnam",
+  "representative_locality": "Hanoi",
+  "latitude": 21.0245,
+  "longitude": 105.8412,
+  "guide_url": "https://worldweatherweb.com/weather/hanoi/"
+ },
+ {
+  "destination": "Cairo",
+  "slug": "cairo",
+  "destination_type": "city",
+  "country": "Egypt",
+  "representative_locality": "Cairo",
+  "latitude": 30.0626,
+  "longitude": 31.2497,
+  "guide_url": "https://worldweatherweb.com/weather/cairo/"
+ },
+ {
+  "destination": "Kyoto",
+  "slug": "kyoto",
+  "destination_type": "city",
+  "country": "Japan",
+  "representative_locality": "Kyoto",
+  "latitude": 35.0211,
+  "longitude": 135.7538,
+  "guide_url": "https://worldweatherweb.com/weather/kyoto/"
+ },
+ {
+  "destination": "Stockholm",
+  "slug": "stockholm",
+  "destination_type": "city",
+  "country": "Sweden",
+  "representative_locality": "Stockholm",
+  "latitude": 59.3294,
+  "longitude": 18.0687,
+  "guide_url": "https://worldweatherweb.com/weather/stockholm/"
+ },
+ {
+  "destination": "Malaga",
+  "slug": "malaga",
+  "destination_type": "city",
+  "country": "Spain",
+  "representative_locality": "Málaga",
+  "latitude": 36.7202,
+  "longitude": -4.4203,
+  "guide_url": "https://worldweatherweb.com/weather/malaga/"
+ },
+ {
+  "destination": "Beijing",
+  "slug": "beijing",
+  "destination_type": "city",
+  "country": "China",
+  "representative_locality": "Beijing",
+  "latitude": 39.9075,
+  "longitude": 116.3972,
+  "guide_url": "https://worldweatherweb.com/weather/beijing/"
+ },
+ {
+  "destination": "Melbourne",
+  "slug": "melbourne",
+  "destination_type": "city",
+  "country": "Australia",
+  "representative_locality": "Melbourne",
+  "latitude": -37.814,
+  "longitude": 144.9633,
+  "guide_url": "https://worldweatherweb.com/weather/melbourne/"
+ },
+ {
+  "destination": "Mykonos",
+  "slug": "mykonos",
+  "destination_type": "city",
+  "country": "Greece",
+  "representative_locality": "Mykonos Town",
+  "latitude": 37.4467,
+  "longitude": 25.3289,
+  "guide_url": "https://worldweatherweb.com/weather/mykonos/"
+ },
+ {
+  "destination": "Ho Chi Minh City",
+  "slug": "ho-chi-minh-city",
+  "destination_type": "city",
+  "country": "Vietnam",
+  "representative_locality": "Ho Chi Minh City",
+  "latitude": 10.823,
+  "longitude": 106.6296,
+  "guide_url": "https://worldweatherweb.com/weather/ho-chi-minh-city/"
+ },
+ {
+  "destination": "Osaka",
+  "slug": "osaka",
+  "destination_type": "city",
+  "country": "Japan",
+  "representative_locality": "Osaka",
+  "latitude": 34.6938,
+  "longitude": 135.5011,
+  "guide_url": "https://worldweatherweb.com/weather/osaka/"
+ },
+ {
+  "destination": "Oslo",
+  "slug": "oslo",
+  "destination_type": "city",
+  "country": "Norway",
+  "representative_locality": "Oslo",
+  "latitude": 59.9127,
+  "longitude": 10.7461,
+  "guide_url": "https://worldweatherweb.com/weather/oslo/"
+ },
+ {
+  "destination": "Algarve",
+  "slug": "algarve",
+  "destination_type": "city",
+  "country": "Portugal",
+  "representative_locality": "Faro",
+  "latitude": 37.0194,
+  "longitude": -7.9322,
+  "guide_url": "https://worldweatherweb.com/weather/algarve/"
+ },
+ {
+  "destination": "Tenerife",
+  "slug": "tenerife",
+  "destination_type": "city",
+  "country": "Spain",
+  "representative_locality": "Santa Cruz de Tenerife",
+  "latitude": 28.2916,
+  "longitude": -16.6291,
+  "guide_url": "https://worldweatherweb.com/weather/tenerife/"
+ },
+ {
+  "destination": "Dubrovnik",
+  "slug": "dubrovnik",
+  "destination_type": "city",
+  "country": "Croatia",
+  "representative_locality": "Dubrovnik",
+  "latitude": 42.6412,
+  "longitude": 18.1091,
+  "guide_url": "https://worldweatherweb.com/weather/dubrovnik/"
+ },
+ {
+  "destination": "Auckland",
+  "slug": "auckland",
+  "destination_type": "city",
+  "country": "New Zealand",
+  "representative_locality": "Auckland",
+  "latitude": -36.8485,
+  "longitude": 174.7635,
+  "guide_url": "https://worldweatherweb.com/weather/auckland/"
+ },
+ {
+  "destination": "Valencia",
+  "slug": "valencia",
+  "destination_type": "city",
+  "country": "Spain",
+  "representative_locality": "Valencia, Spain",
+  "latitude": 39.4699,
+  "longitude": -0.3763,
+  "guide_url": "https://worldweatherweb.com/weather/valencia/"
+ },
+ {
+  "destination": "Santiago",
+  "slug": "santiago",
+  "destination_type": "city",
+  "country": "Chile",
+  "representative_locality": "Santiago",
+  "latitude": -33.4569,
+  "longitude": -70.6483,
+  "guide_url": "https://worldweatherweb.com/weather/santiago/"
+ },
+ {
+  "destination": "Calgary",
+  "slug": "calgary",
+  "destination_type": "city",
+  "country": "Canada",
+  "representative_locality": "Calgary",
+  "latitude": 51.0501,
+  "longitude": -114.0853,
+  "guide_url": "https://worldweatherweb.com/weather/calgary/"
+ },
+ {
+  "destination": "Medellin",
+  "slug": "medellin",
+  "destination_type": "city",
+  "country": "Colombia",
+  "representative_locality": "Medellín",
+  "latitude": 6.245,
+  "longitude": -75.5715,
+  "guide_url": "https://worldweatherweb.com/weather/medellin/"
+ },
+ {
+  "destination": "Helsinki",
+  "slug": "helsinki",
+  "destination_type": "city",
+  "country": "Finland",
+  "representative_locality": "Helsinki",
+  "latitude": 60.1695,
+  "longitude": 24.9354,
+  "guide_url": "https://worldweatherweb.com/weather/helsinki/"
+ },
+ {
+  "destination": "Chiang Mai",
+  "slug": "chiang-mai",
+  "destination_type": "city",
+  "country": "Thailand",
+  "representative_locality": "Chiang Mai",
+  "latitude": 18.7904,
+  "longitude": 98.9847,
+  "guide_url": "https://worldweatherweb.com/weather/chiang-mai/"
+ },
+ {
+  "destination": "Guadalajara",
+  "slug": "guadalajara",
+  "destination_type": "city",
+  "country": "Mexico",
+  "representative_locality": "Guadalajara",
+  "latitude": 20.6774,
+  "longitude": -103.3475,
+  "guide_url": "https://worldweatherweb.com/weather/guadalajara/"
+ },
+ {
+  "destination": "Delhi",
+  "slug": "delhi",
+  "destination_type": "city",
+  "country": "India",
+  "representative_locality": "Delhi",
+  "latitude": 28.6519,
+  "longitude": 77.2315,
+  "guide_url": "https://worldweatherweb.com/weather/delhi/"
+ },
+ {
+  "destination": "Brisbane",
+  "slug": "brisbane",
+  "destination_type": "city",
+  "country": "Australia",
+  "representative_locality": "Brisbane",
+  "latitude": -27.4679,
+  "longitude": 153.0281,
+  "guide_url": "https://worldweatherweb.com/weather/brisbane/"
+ },
+ {
+  "destination": "Monaco",
+  "slug": "monaco",
+  "destination_type": "city",
+  "country": "Monaco",
+  "representative_locality": "Monaco",
+  "latitude": 43.7372,
+  "longitude": 7.4215,
+  "guide_url": "https://worldweatherweb.com/weather/monaco/"
+ },
+ {
+  "destination": "Positano",
+  "slug": "positano",
+  "destination_type": "city",
+  "country": "Italy",
+  "representative_locality": "Positano",
+  "latitude": 40.6281,
+  "longitude": 14.485,
+  "guide_url": "https://worldweatherweb.com/weather/positano/"
+ },
+ {
+  "destination": "Brussels",
+  "slug": "brussels",
+  "destination_type": "city",
+  "country": "Belgium",
+  "representative_locality": "Brussels",
+  "latitude": 50.8505,
+  "longitude": 4.3488,
+  "guide_url": "https://worldweatherweb.com/weather/brussels/"
+ },
+ {
+  "destination": "Bergen",
+  "slug": "bergen",
+  "destination_type": "city",
+  "country": "Norway",
+  "representative_locality": "Bergen",
+  "latitude": 60.393,
+  "longitude": 5.3242,
+  "guide_url": "https://worldweatherweb.com/weather/bergen/"
+ },
+ {
+  "destination": "Bogota",
+  "slug": "bogota",
+  "destination_type": "city",
+  "country": "Colombia",
+  "representative_locality": "Bogotá",
+  "latitude": 4.6097,
+  "longitude": -74.0817,
+  "guide_url": "https://worldweatherweb.com/weather/bogota/"
+ },
+ {
+  "destination": "Da Nang",
+  "slug": "da-nang",
+  "destination_type": "city",
+  "country": "Vietnam",
+  "representative_locality": "Da Nang",
+  "latitude": 16.0678,
+  "longitude": 108.2208,
+  "guide_url": "https://worldweatherweb.com/weather/da-nang/"
+ },
+ {
+  "destination": "Manila",
+  "slug": "manila",
+  "destination_type": "city",
+  "country": "Philippines",
+  "representative_locality": "Manila",
+  "latitude": 14.6042,
+  "longitude": 120.9822,
+  "guide_url": "https://worldweatherweb.com/weather/manila/"
+ },
+ {
+  "destination": "Sapporo",
+  "slug": "sapporo",
+  "destination_type": "city",
+  "country": "Japan",
+  "representative_locality": "Sapporo",
+  "latitude": 43.0667,
+  "longitude": 141.35,
+  "guide_url": "https://worldweatherweb.com/weather/sapporo/"
+ },
+ {
+  "destination": "Kuala Lumpur",
+  "slug": "kuala-lumpur",
+  "destination_type": "city",
+  "country": "Malaysia",
+  "representative_locality": "Kuala Lumpur",
+  "latitude": 3.1412,
+  "longitude": 101.6865,
+  "guide_url": "https://worldweatherweb.com/weather/kuala-lumpur/"
+ },
+ {
+  "destination": "Split",
+  "slug": "split",
+  "destination_type": "city",
+  "country": "Croatia",
+  "representative_locality": "Split",
+  "latitude": 43.5089,
+  "longitude": 16.4392,
+  "guide_url": "https://worldweatherweb.com/weather/split/"
+ },
+ {
+  "destination": "Krakow",
+  "slug": "krakow",
+  "destination_type": "city",
+  "country": "Poland",
+  "representative_locality": "Kraków",
+  "latitude": 50.0614,
+  "longitude": 19.9366,
+  "guide_url": "https://worldweatherweb.com/weather/krakow/"
+ },
+ {
+  "destination": "Mumbai",
+  "slug": "mumbai",
+  "destination_type": "city",
+  "country": "India",
+  "representative_locality": "Mumbai",
+  "latitude": 19.0728,
+  "longitude": 72.8826,
+  "guide_url": "https://worldweatherweb.com/weather/mumbai/"
+ },
+ {
+  "destination": "Antalya",
+  "slug": "antalya",
+  "destination_type": "city",
+  "country": "Turkey",
+  "representative_locality": "Antalya",
+  "latitude": 36.9081,
+  "longitude": 30.6956,
+  "guide_url": "https://worldweatherweb.com/weather/antalya/"
+ },
+ {
+  "destination": "Granada",
+  "slug": "granada",
+  "destination_type": "city",
+  "country": "Spain",
+  "representative_locality": "Granada",
+  "latitude": 37.1882,
+  "longitude": -3.6067,
+  "guide_url": "https://worldweatherweb.com/weather/granada/"
+ },
+ {
+  "destination": "Casablanca",
+  "slug": "casablanca",
+  "destination_type": "city",
+  "country": "Morocco",
+  "representative_locality": "Casablanca",
+  "latitude": 33.5883,
+  "longitude": -7.6114,
+  "guide_url": "https://worldweatherweb.com/weather/casablanca/"
+ },
+ {
+  "destination": "Cappadocia",
+  "slug": "cappadocia",
+  "destination_type": "city",
+  "country": "Turkey",
+  "representative_locality": "Goreme",
+  "latitude": 38.6431,
+  "longitude": 34.8289,
+  "guide_url": "https://worldweatherweb.com/weather/cappadocia/"
+ },
+ {
+  "destination": "Spain",
+  "slug": "spain",
+  "destination_type": "country",
+  "country": "Spain",
+  "representative_locality": "Toledo",
+  "latitude": 39.8628,
+  "longitude": -4.0273,
+  "guide_url": "https://worldweatherweb.com/weather/spain/"
+ },
+ {
+  "destination": "Italy",
+  "slug": "italy",
+  "destination_type": "country",
+  "country": "Italy",
+  "representative_locality": "Bologna",
+  "latitude": 44.4949,
+  "longitude": 11.3426,
+  "guide_url": "https://worldweatherweb.com/weather/italy/"
+ },
+ {
+  "destination": "Japan",
+  "slug": "japan",
+  "destination_type": "country",
+  "country": "Japan",
+  "representative_locality": "Nagoya",
+  "latitude": 35.1815,
+  "longitude": 136.9066,
+  "guide_url": "https://worldweatherweb.com/weather/japan/"
+ },
+ {
+  "destination": "France",
+  "slug": "france",
+  "destination_type": "country",
+  "country": "France",
+  "representative_locality": "Lyon",
+  "latitude": 45.764,
+  "longitude": 4.8357,
+  "guide_url": "https://worldweatherweb.com/weather/france/"
+ },
+ {
+  "destination": "Portugal",
+  "slug": "portugal",
+  "destination_type": "country",
+  "country": "Portugal",
+  "representative_locality": "Coimbra",
+  "latitude": 40.2033,
+  "longitude": -8.4103,
+  "guide_url": "https://worldweatherweb.com/weather/portugal/"
+ },
+ {
+  "destination": "Canada",
+  "slug": "canada",
+  "destination_type": "country",
+  "country": "Canada",
+  "representative_locality": "Ottawa",
+  "latitude": 45.4215,
+  "longitude": -75.6972,
+  "guide_url": "https://worldweatherweb.com/weather/canada/"
+ },
+ {
+  "destination": "Turkey",
+  "slug": "turkey",
+  "destination_type": "country",
+  "country": "Turkey",
+  "representative_locality": "Ankara",
+  "latitude": 39.9334,
+  "longitude": 32.8597,
+  "guide_url": "https://worldweatherweb.com/weather/turkey/"
+ },
+ {
+  "destination": "Greece",
+  "slug": "greece",
+  "destination_type": "country",
+  "country": "Greece",
+  "representative_locality": "Athens",
+  "latitude": 37.9838,
+  "longitude": 23.7275,
+  "guide_url": "https://worldweatherweb.com/weather/greece/"
+ },
+ {
+  "destination": "Australia",
+  "slug": "australia",
+  "destination_type": "country",
+  "country": "Australia",
+  "representative_locality": "Canberra",
+  "latitude": -35.2809,
+  "longitude": 149.13,
+  "guide_url": "https://worldweatherweb.com/weather/australia/"
+ },
+ {
+  "destination": "Thailand",
+  "slug": "thailand",
+  "destination_type": "country",
+  "country": "Thailand",
+  "representative_locality": "Pattaya",
+  "latitude": 12.9236,
+  "longitude": 100.8825,
+  "guide_url": "https://worldweatherweb.com/weather/thailand/"
+ },
+ {
+  "destination": "Colombia",
+  "slug": "colombia",
+  "destination_type": "country",
+  "country": "Colombia",
+  "representative_locality": "Cartagena",
+  "latitude": 10.391,
+  "longitude": -75.4794,
+  "guide_url": "https://worldweatherweb.com/weather/colombia/"
+ },
+ {
+  "destination": "Vietnam",
+  "slug": "vietnam",
+  "destination_type": "country",
+  "country": "Vietnam",
+  "representative_locality": "Hue",
+  "latitude": 16.4637,
+  "longitude": 107.5909,
+  "guide_url": "https://worldweatherweb.com/weather/vietnam/"
+ },
+ {
+  "destination": "United Kingdom",
+  "slug": "united-kingdom",
+  "destination_type": "country",
+  "country": "United Kingdom",
+  "representative_locality": "Manchester",
+  "latitude": 53.4808,
+  "longitude": -2.2426,
+  "guide_url": "https://worldweatherweb.com/weather/united-kingdom/"
+ },
+ {
+  "destination": "Mexico",
+  "slug": "mexico",
+  "destination_type": "country",
+  "country": "Mexico",
+  "representative_locality": "Cancun",
+  "latitude": 21.1619,
+  "longitude": -86.8515,
+  "guide_url": "https://worldweatherweb.com/weather/mexico/"
+ },
+ {
+  "destination": "China",
+  "slug": "china",
+  "destination_type": "country",
+  "country": "China",
+  "representative_locality": "Chengdu",
+  "latitude": 30.5728,
+  "longitude": 104.0668,
+  "guide_url": "https://worldweatherweb.com/weather/china/"
+ },
+ {
+  "destination": "Morocco",
+  "slug": "morocco",
+  "destination_type": "country",
+  "country": "Morocco",
+  "representative_locality": "Fes",
+  "latitude": 34.0181,
+  "longitude": -5.0078,
+  "guide_url": "https://worldweatherweb.com/weather/morocco/"
+ },
+ {
+  "destination": "Germany",
+  "slug": "germany",
+  "destination_type": "country",
+  "country": "Germany",
+  "representative_locality": "Hamburg",
+  "latitude": 53.5511,
+  "longitude": 9.9937,
+  "guide_url": "https://worldweatherweb.com/weather/germany/"
+ },
+ {
+  "destination": "Norway",
+  "slug": "norway",
+  "destination_type": "country",
+  "country": "Norway",
+  "representative_locality": "Trondheim",
+  "latitude": 63.4305,
+  "longitude": 10.3951,
+  "guide_url": "https://worldweatherweb.com/weather/norway/"
+ },
+ {
+  "destination": "Croatia",
+  "slug": "croatia",
+  "destination_type": "country",
+  "country": "Croatia",
+  "representative_locality": "Zagreb",
+  "latitude": 45.815,
+  "longitude": 15.9819,
+  "guide_url": "https://worldweatherweb.com/weather/croatia/"
+ },
+ {
+  "destination": "India",
+  "slug": "india",
+  "destination_type": "country",
+  "country": "India",
+  "representative_locality": "Jaipur",
+  "latitude": 26.9124,
+  "longitude": 75.7873,
+  "guide_url": "https://worldweatherweb.com/weather/india/"
+ },
+ {
+  "destination": "Indonesia",
+  "slug": "indonesia",
+  "destination_type": "country",
+  "country": "Indonesia",
+  "representative_locality": "Jakarta",
+  "latitude": -6.2088,
+  "longitude": 106.8456,
+  "guide_url": "https://worldweatherweb.com/weather/indonesia/"
+ },
+ {
+  "destination": "Netherlands",
+  "slug": "netherlands",
+  "destination_type": "country",
+  "country": "Netherlands",
+  "representative_locality": "Utrecht",
+  "latitude": 52.0907,
+  "longitude": 5.1214,
+  "guide_url": "https://worldweatherweb.com/weather/netherlands/"
+ },
+ {
+  "destination": "Iceland",
+  "slug": "iceland",
+  "destination_type": "country",
+  "country": "Iceland",
+  "representative_locality": "Akureyri",
+  "latitude": 65.6885,
+  "longitude": -18.1262,
+  "guide_url": "https://worldweatherweb.com/weather/iceland/"
+ },
+ {
+  "destination": "United Arab Emirates",
+  "slug": "united-arab-emirates",
+  "destination_type": "country",
+  "country": "United Arab Emirates",
+  "representative_locality": "Abu Dhabi",
+  "latitude": 24.4539,
+  "longitude": 54.3773,
+  "guide_url": "https://worldweatherweb.com/weather/united-arab-emirates/"
+ },
+ {
+  "destination": "Ireland",
+  "slug": "ireland",
+  "destination_type": "country",
+  "country": "Ireland",
+  "representative_locality": "Galway",
+  "latitude": 53.2707,
+  "longitude": -9.0568,
+  "guide_url": "https://worldweatherweb.com/weather/ireland/"
+ },
+ {
+  "destination": "South Korea",
+  "slug": "south-korea",
+  "destination_type": "country",
+  "country": "South Korea",
+  "representative_locality": "Busan",
+  "latitude": 35.1796,
+  "longitude": 129.0756,
+  "guide_url": "https://worldweatherweb.com/weather/south-korea/"
+ },
+ {
+  "destination": "Taiwan",
+  "slug": "taiwan",
+  "destination_type": "country",
+  "country": "Taiwan",
+  "representative_locality": "Taichung",
+  "latitude": 24.1477,
+  "longitude": 120.6736,
+  "guide_url": "https://worldweatherweb.com/weather/taiwan/"
+ },
+ {
+  "destination": "Argentina",
+  "slug": "argentina",
+  "destination_type": "country",
+  "country": "Argentina",
+  "representative_locality": "Cordoba",
+  "latitude": -31.4201,
+  "longitude": -64.1888,
+  "guide_url": "https://worldweatherweb.com/weather/argentina/"
+ },
+ {
+  "destination": "Brazil",
+  "slug": "brazil",
+  "destination_type": "country",
+  "country": "Brazil",
+  "representative_locality": "Brasilia",
+  "latitude": -15.8267,
+  "longitude": -47.9218,
+  "guide_url": "https://worldweatherweb.com/weather/brazil/"
+ },
+ {
+  "destination": "South Africa",
+  "slug": "south-africa",
+  "destination_type": "country",
+  "country": "South Africa",
+  "representative_locality": "Johannesburg",
+  "latitude": -26.2041,
+  "longitude": 28.0473,
+  "guide_url": "https://worldweatherweb.com/weather/south-africa/"
+ },
+ {
+  "destination": "Austria",
+  "slug": "austria",
+  "destination_type": "country",
+  "country": "Austria",
+  "representative_locality": "Salzburg",
+  "latitude": 47.8095,
+  "longitude": 13.055,
+  "guide_url": "https://worldweatherweb.com/weather/austria/"
+ },
+ {
+  "destination": "Peru",
+  "slug": "peru",
+  "destination_type": "country",
+  "country": "Peru",
+  "representative_locality": "Cusco",
+  "latitude": -13.5319,
+  "longitude": -71.9675,
+  "guide_url": "https://worldweatherweb.com/weather/peru/"
+ },
+ {
+  "destination": "Egypt",
+  "slug": "egypt",
+  "destination_type": "country",
+  "country": "Egypt",
+  "representative_locality": "Luxor",
+  "latitude": 25.6872,
+  "longitude": 32.6396,
+  "guide_url": "https://worldweatherweb.com/weather/egypt/"
+ },
+ {
+  "destination": "Sweden",
+  "slug": "sweden",
+  "destination_type": "country",
+  "country": "Sweden",
+  "representative_locality": "Gothenburg",
+  "latitude": 57.7089,
+  "longitude": 11.9746,
+  "guide_url": "https://worldweatherweb.com/weather/sweden/"
+ },
+ {
+  "destination": "New Zealand",
+  "slug": "new-zealand",
+  "destination_type": "country",
+  "country": "New Zealand",
+  "representative_locality": "Wellington",
+  "latitude": -41.2865,
+  "longitude": 174.7762,
+  "guide_url": "https://worldweatherweb.com/weather/new-zealand/"
+ },
+ {
+  "destination": "Chile",
+  "slug": "chile",
+  "destination_type": "country",
+  "country": "Chile",
+  "representative_locality": "Valparaiso",
+  "latitude": -33.0472,
+  "longitude": -71.6127,
+  "guide_url": "https://worldweatherweb.com/weather/chile/"
+ },
+ {
+  "destination": "Philippines",
+  "slug": "philippines",
+  "destination_type": "country",
+  "country": "Philippines",
+  "representative_locality": "Cebu City",
+  "latitude": 10.3157,
+  "longitude": 123.8854,
+  "guide_url": "https://worldweatherweb.com/weather/philippines/"
+ },
+ {
+  "destination": "Malaysia",
+  "slug": "malaysia",
+  "destination_type": "country",
+  "country": "Malaysia",
+  "representative_locality": "George Town, Penang",
+  "latitude": 5.4141,
+  "longitude": 100.3288,
+  "guide_url": "https://worldweatherweb.com/weather/malaysia/"
+ },
+ {
+  "destination": "California",
+  "slug": "california",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "San Francisco",
+  "latitude": 37.7749,
+  "longitude": -122.4194,
+  "guide_url": "https://worldweatherweb.com/weather/california/"
+ },
+ {
+  "destination": "Florida",
+  "slug": "florida",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Orlando",
+  "latitude": 28.5383,
+  "longitude": -81.3792,
+  "guide_url": "https://worldweatherweb.com/weather/florida/"
+ },
+ {
+  "destination": "Texas",
+  "slug": "texas",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Austin",
+  "latitude": 30.2672,
+  "longitude": -97.7431,
+  "guide_url": "https://worldweatherweb.com/weather/texas/"
+ },
+ {
+  "destination": "New York",
+  "slug": "new-york",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Albany",
+  "latitude": 42.6526,
+  "longitude": -73.7562,
+  "guide_url": "https://worldweatherweb.com/weather/new-york/"
+ },
+ {
+  "destination": "Hawaii",
+  "slug": "hawaii",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Honolulu",
+  "latitude": 21.3099,
+  "longitude": -157.8581,
+  "guide_url": "https://worldweatherweb.com/weather/hawaii/"
+ },
+ {
+  "destination": "Arizona",
+  "slug": "arizona",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Tucson",
+  "latitude": 32.2217,
+  "longitude": -110.9265,
+  "guide_url": "https://worldweatherweb.com/weather/arizona/"
+ },
+ {
+  "destination": "Nevada",
+  "slug": "nevada",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Las Vegas",
+  "latitude": 36.1699,
+  "longitude": -115.1398,
+  "guide_url": "https://worldweatherweb.com/weather/nevada/"
+ },
+ {
+  "destination": "Colorado",
+  "slug": "colorado",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Denver",
+  "latitude": 39.7392,
+  "longitude": -104.9903,
+  "guide_url": "https://worldweatherweb.com/weather/colorado/"
+ },
+ {
+  "destination": "Washington",
+  "slug": "washington",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Seattle",
+  "latitude": 47.6062,
+  "longitude": -122.3321,
+  "guide_url": "https://worldweatherweb.com/weather/washington/"
+ },
+ {
+  "destination": "Oregon",
+  "slug": "oregon",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Portland",
+  "latitude": 45.5152,
+  "longitude": -122.6784,
+  "guide_url": "https://worldweatherweb.com/weather/oregon/"
+ },
+ {
+  "destination": "Utah",
+  "slug": "utah",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Salt Lake City",
+  "latitude": 40.7608,
+  "longitude": -111.891,
+  "guide_url": "https://worldweatherweb.com/weather/utah/"
+ },
+ {
+  "destination": "Tennessee",
+  "slug": "tennessee",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Nashville",
+  "latitude": 36.1627,
+  "longitude": -86.7816,
+  "guide_url": "https://worldweatherweb.com/weather/tennessee/"
+ },
+ {
+  "destination": "Georgia",
+  "slug": "georgia",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Atlanta",
+  "latitude": 33.749,
+  "longitude": -84.388,
+  "guide_url": "https://worldweatherweb.com/weather/georgia/"
+ },
+ {
+  "destination": "North Carolina",
+  "slug": "north-carolina",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Charlotte",
+  "latitude": 35.2271,
+  "longitude": -80.8431,
+  "guide_url": "https://worldweatherweb.com/weather/north-carolina/"
+ },
+ {
+  "destination": "South Carolina",
+  "slug": "south-carolina",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Charleston",
+  "latitude": 32.7765,
+  "longitude": -79.9311,
+  "guide_url": "https://worldweatherweb.com/weather/south-carolina/"
+ },
+ {
+  "destination": "Massachusetts",
+  "slug": "massachusetts",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Boston",
+  "latitude": 42.3601,
+  "longitude": -71.0589,
+  "guide_url": "https://worldweatherweb.com/weather/massachusetts/"
+ },
+ {
+  "destination": "Illinois",
+  "slug": "illinois",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Springfield",
+  "latitude": 39.7817,
+  "longitude": -89.6501,
+  "guide_url": "https://worldweatherweb.com/weather/illinois/"
+ },
+ {
+  "destination": "Alaska",
+  "slug": "alaska",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Anchorage",
+  "latitude": 61.2181,
+  "longitude": -149.9003,
+  "guide_url": "https://worldweatherweb.com/weather/alaska/"
+ },
+ {
+  "destination": "Montana",
+  "slug": "montana",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Bozeman",
+  "latitude": 45.677,
+  "longitude": -111.0429,
+  "guide_url": "https://worldweatherweb.com/weather/montana/"
+ },
+ {
+  "destination": "Wyoming",
+  "slug": "wyoming",
+  "destination_type": "us_state",
+  "country": "United States",
+  "representative_locality": "Jackson",
+  "latitude": 43.4799,
+  "longitude": -110.7624,
+  "guide_url": "https://worldweatherweb.com/weather/wyoming/"
+ }
+]
